@@ -1,0 +1,12 @@
+# Python junk
+venv/
+__pycache__/
+*.pyc
+
+# Node junk
+node_modules/
+.next/
+dist/
+
+# Env vars
+.env
